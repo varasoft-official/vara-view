@@ -22,7 +22,7 @@
 릴리스 본문에 파일마다 SHA-256 값이 있습니다. 받은 파일이 바뀌지 않았는지 확인할 때 쓰세요.
 
 ```powershell
-Get-FileHash .\VARAVIEW-0.1.1-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAVIEW-0.1.2-setup.exe -Algorithm SHA256
 ```
 
 ---
@@ -129,7 +129,7 @@ Get-FileHash .\VARAVIEW-0.1.1-setup.exe -Algorithm SHA256
 
 - 64비트 Windows 10, Windows 11 (32비트 윈도우와 Windows 10 이전 버전에서는 설치 프로그램이 멈추고 안내를 띄웁니다)
 - 관리자 권한 필요 없음
-- 설치하면 약 14.7MB (0.1.1 기준)
+- 설치하면 약 14.9MB (0.1.2 기준)
 - HEIC·AVIF 를 보려면 윈도우 코덱이 필요합니다(위 「열 수 있는 형식」 참고)
 - 자동 시험은 Windows Server 2025 에서 했습니다. 일반 Windows 10·11 PC 와 고배율 모니터에서는 아직 따로 확인하지 않았습니다
 
@@ -162,7 +162,7 @@ Get-FileHash .\VARAVIEW-0.1.1-setup.exe -Algorithm SHA256
 아직 코드 서명(만든 곳을 윈도우에 증명하는 인증서)을 하지 않아서, 윈도우가 처음 보는 프로그램으로 보고 실행을 한 번 막습니다. 아래 순서로 누르면 설치됩니다.
 
 1. 「Windows의 PC 보호」 화면이 뜨면 글 아래의 **추가 정보**(More info)를 누릅니다.
-2. 앱 이름이 받은 파일 이름(예: `VARAVIEW-0.1.1-setup.exe`)인지 보고 **실행**(Run anyway)을 누릅니다. 서명이 없어서 게시자는 「알 수 없는 게시자」로 나옵니다.
+2. 앱 이름이 받은 파일 이름(예: `VARAVIEW-0.1.2-setup.exe`)인지 보고 **실행**(Run anyway)을 누릅니다. 서명이 없어서 게시자는 「알 수 없는 게시자」로 나옵니다.
 
 받은 파일이 바뀌지 않았는지는 릴리스 본문의 SHA-256 값으로 확인할 수 있습니다. 실제 화면은 [홈페이지의 설치 경고 안내](https://view.vara.co.kr/#install)에서 볼 수 있습니다.
 
@@ -208,6 +208,7 @@ JPG 는 그림을 다시 압축하지 않고 방향값만 바꿔 저장하므로
 
 | 버전 | 날짜 | 요약 |
 | :--- | :--- | :--- |
+| [0.1.2](https://github.com/varasoft-official/vara-view/releases/tag/v0.1.2) | 2026-12-23 | 여는 시간 개선 — 창을 만들기 전에 첫 사진부터 풀기, 켤 때 창 전환 효과 끔, 큰 PNG·BMP·TIFF·TGA 줄여 풀기 |
 | [0.1.1](https://github.com/varasoft-official/vara-view/releases/tag/v0.1.1) | 2026-12-23 | 넘기기 속도와 메모리 개선 — 사진을 화면에 보이는 크기로 풀어 두기, JPEG 줄여 풀기 전용 경로, 처음 창 크기 조정 |
 | [0.1.0](https://github.com/varasoft-official/vara-view/releases/tag/v0.1.0) | 2026-12-23 | 첫 시험판 — 보기·넘기기, 압축 파일 안의 그림 보기, 사진 정보, 돌려 저장·자르기·변환, 파일 정리와 되돌리기 |
 
